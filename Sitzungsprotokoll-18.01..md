@@ -30,14 +30,15 @@ für Unterrichtszwecke suchen wir Freiwillige, die ihre Bewegungsdaten "spenden"
 
 * CSV Writer aktualisiert :white_check_mark:
 
+* CDMA Zelle implementieren :red_circle:  Komplett anderes Format
+
+* Dateieinträge dynamisch zählen (shared preferences) (kein CSV Reader mehr) :white_check_mark:
+
 ToDo
 * Mehr Testgeräte 
 
-* Dateieinträge dynamisch zählen (shared preferences) (kein CSV Reader mehr) 
-
-* CDMA Zelle implementieren
 
 # Generell ToDo
 * StrukturPuzzle als .odp Datei hochladen :white_check_mark:
 
-* Android App weiterentwickeln
+* Android App weiterentwickeln :white_check_mark:
