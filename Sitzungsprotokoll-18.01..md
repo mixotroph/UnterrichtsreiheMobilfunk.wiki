@@ -1,5 +1,5 @@
 # Arbeitsmaterialien bereitstellen und evaluieren
-Ursprung: Didaktik FU / Überarbeitung von Chris / Überarbeitung 17.01. Info Fachseminar
+Ursprung: Didaktik FU / Überarbeitung von Chris / Überarbeitung 18.01. Info Fachseminar
 Generalisierung, so dass diese möglichst allgemein eingesetzt werden können.
 Überarbeitung der fachlichen Inhalte (u.a. didaktische Reduktion/ fachliche Korrektheit)
 
