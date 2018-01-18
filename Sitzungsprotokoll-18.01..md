@@ -26,16 +26,16 @@ für Unterrichtszwecke suchen wir Freiwillige, die ihre Bewegungsdaten "spenden"
 
 
 # App Debugging
--WCDMA Support implementiert
+* WCDMA Support implementiert :white_check_mark:
 
--CSV Writer aktualisiert
+* CSV Writer aktualisiert :white_check_mark:
 
 ToDo
--Mehr Testgeräte 
+* Mehr Testgeräte 
 
--Dateieinträge dynamisch zählen (shared preferences) (kein CSV Reader mehr)
+* Dateieinträge dynamisch zählen (shared preferences) (kein CSV Reader mehr) 
 
--CDMA Zelle implementieren
+* CDMA Zelle implementieren
 
 # Generell ToDo
 StrukturPuzzle als .odp Datei hochladen :white_check_mark:
