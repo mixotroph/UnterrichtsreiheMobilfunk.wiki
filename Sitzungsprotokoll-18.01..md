@@ -1,7 +1,7 @@
 # Arbeitsmaterialien bereitstellen und evaluieren
 Ursprung: Didaktik FU / Überarbeitung von Chris / Überarbeitung 18.01. Info Fachseminar
 Generalisierung, so dass diese möglichst allgemein eingesetzt werden können.
-Überarbeitung der fachlichen Inhalte (u.a. didaktische Reduktion/ fachliche Korrektheit)
+Überarbeitung der fachlichen Inhalte (u.a. didaktische Reduktion/fachliche Korrektheit)
 
 
 Weitere: Wissensfabrik IT2School: https://www.wissensfabrik.de/portal/fep/de/dt.jsp?setCursor=1_554644_567437
@@ -38,6 +38,6 @@ ToDo
 * CDMA Zelle implementieren
 
 # Generell ToDo
-StrukturPuzzle als .odp Datei hochladen :white_check_mark:
+* StrukturPuzzle als .odp Datei hochladen :white_check_mark:
 
-Android App weiterentwickeln
+* Android App weiterentwickeln
