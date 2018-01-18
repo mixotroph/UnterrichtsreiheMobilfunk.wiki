@@ -27,11 +27,14 @@ für Unterrichtszwecke suchen wir Freiwillige, die ihre Bewegungsdaten "spenden"
 
 # App Debugging
 -WCDMA Support implementiert
+
 -CSV Writer aktualisiert
 
 ToDo
 -Mehr Testgeräte 
+
 -Dateieinträge dynamisch zählen (shared preferences) (kein CSV Reader mehr)
+
 -CDMA Zelle implementieren
 
 # Generell ToDo
