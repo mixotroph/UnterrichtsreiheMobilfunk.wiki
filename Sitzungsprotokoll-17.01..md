@@ -8,10 +8,15 @@ Weitere: Wissensfabrik IT2School: https://www.wissensfabrik.de/portal/fep/de/dt.
 
 # Profile für Funkzellenortung Zeitraum 2 Wochen
 Lehrkraft -> Alex
-OpenDataAktivist -> Kontakt über Adrian, unklar ob Daten veröffentlicht werden könne
+
+OpenDataAktivist -> Kontakt über Adrian, unklar ob Daten veröffentlicht werden können
+
 Busfahrer -> Kontakt über Alex
+
 Flugbegleiterin -> Kontakt über Alex
+
 Flughafeningeneurin -> Kontakt über Chris
+
 Uni wissenschaftlicher Mitarbeiter -> Kontakt über Max
 
 Schreiben an potentielle Spender_innen:
