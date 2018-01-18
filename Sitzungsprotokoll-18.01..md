@@ -38,6 +38,6 @@ ToDo
 -CDMA Zelle implementieren
 
 # Generell ToDo
-StrukturPuzzle als .odp Datei hochladen WHITE HEAVY CHECK MARK
+StrukturPuzzle als .odp Datei hochladen :white_check_mark:
 
 Android App weiterentwickeln
