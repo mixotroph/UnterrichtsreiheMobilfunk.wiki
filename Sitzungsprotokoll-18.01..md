@@ -17,7 +17,7 @@ Flugbegleiterin -> Kontakt über Alex
 
 Flughafeningeneurin -> Kontakt über Chris
 
-Uni wissenschaftlicher Mitarbeiter -> Kontakt über Max
+Uni wissenschaftlicher Mitarbeiter -> Kontakt über Adrian
 
 Schreiben an potentielle Spender_innen:
 
